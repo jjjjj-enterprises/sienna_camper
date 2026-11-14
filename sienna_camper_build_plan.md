@@ -529,7 +529,7 @@ Neither upgrade changes any dimension in the cut list below — same sizes, diff
 | Kitchen drawer spreaders (¾", from the ¾" sheet's offcut) | 3 | 19" x 2" — between the cheek tops, flush, 3/16" over the box |
 | Battery drawer bottom (Panel A right) | 1 | **19.25" x 21.25"** (1/2" — the base under the 48 lb stack. **20 x 22 is the box's OUTER footprint**, which is the size for a bottom sitting *under* the walls; this one is housed in a 3/8" glued rabbet, and that takes 3/4" off each dimension. Cut it last, off the glued-up box, not to the number) |
 | **Panel C front wall** | 1 | **46" x 17"** (1/2") — 120mm fan hole + two 1" grommet holes, positions in the Panel C Front Wall render. Cut ~1/8" oversize and trim to the frame |
-| **Fridge tray** | 1 | **17⅞" x 28¾"** (1/2" — the fridge's base + ⅛") + two 2½" side aprons, 28¾" each (a 1×4 ripped to 2½"; Fridge Tray sheet), glued+screwed to its edges — the slides' moving members screw to them and their top edges are the fridge's anti-shift lip. Cut from a 29 x 18 blank, **cross-grain** (see the buy note above) |
+| **Fridge tray** | 1 | **17⅞" x 28¾"** (1/2" — the fridge's base + ⅛") + two 2½" side aprons, 28¾" each (a 1×4 ripped to 2½"; Fridge Tray sheet), glued+screwed to its edges, and, as built 14 Nov 2026, a thin stop strip screwed across the front-wall end between the aprons (the strap alone let the fridge slide), with an extra screw ¾" from each apron's tailgate end (loading the fridge on and off the pulled-out tray loads that end most; pilot through the apron and into the ply edge, drive by hand: both split easily) — the slides' moving members screw to them and their top edges are the fridge's anti-shift lip. Cut from a 29 x 18 blank, **cross-grain** (see the buy note above) |
 
 **No third sheet.** Every plywood part is in the two tables above — front wall and fridge tray on the 1/2" sheet, all four battery-drawer walls on the 3/4". The WAVE 3 needs no shelf or glide strips: it sits on the bay floor under a cam strap (Component 8, step 2).
 
@@ -909,6 +909,8 @@ The ONE 16AWG SAE line runs DELTA 3 → fuse block; **both** circuits branch at 
 | P10 | W1209 controller — 4 screw terminals | **+12V** ← SW2 LOAD; **GND** ← neg bus (18AWG black); **K0** ← short jumper from +12V; **K1** → fan feed wire. Strip 1/4", screws snug. Settings: mode C (cooling), fans ON ~95°F / OFF ~86°F |
 | P11 | W1209 2-pin probe header | NTC probe plug clicks on; the lead runs through the grommet and back along the driver fixed rail (~4½ ft run and the stock lead is 2 ft: use a 10K 3950 NTC probe with a 2 m lead, or splice 3 ft of 2-conductor wire, soldered and heat-shrunk); the TIP zip-ties at the rail's tailgate end, ~1" from the louvered end |
 | P12 | W1209 K1 → fan | K1 → the fan's red; the fan's black → neg bus. One fan, so no lever nuts. Tug-test every wire |
+
+> **Check the colors at every SAE join.** SAE plugs are polarity-agnostic in shape: any two mate, but brands wire them opposite ways, so red on one side can meet black on the other. **As built, the car-plug adapter → OYMSAE join reversed the colors**, so on this build the black wire of extension #3 is + (tape-marked) and lands on the fuse block's +IN. Your parts may match, or your kit may include a polarity-reversing SAE adapter that puts the colors back. Before crimping anything after a join: plug the whole run together, turn the EcoFlow's 12V on, and meter the cut end. Mark which wire reads + and wire by the meter, not the insulation color.
 
 **Wire + termination spec:** main run = the OYMSAE cord's own 16AWG; in-bay branches = 18AWG red/black hookup wire. Crimps: heat-shrink #10 rings (block studs) and 0.25" female spades (switch tabs) — crimp, tug-test, then shrink. SW3 is a spare on the panel (the cooktop is 120V AC, switched at Power strip 2's own outlet switch).
 
@@ -2759,7 +2761,7 @@ Two secondary items: **the bikes will obscure the license plate and rear lights*
 
 ### Appendix J — WAVE 3 Window Vent Panel (DRAFT, not yet built)
 
-**Why this exists:** the official [EcoFlow WAVE Car Vent Kit](https://us.ecoflow.com/products/wave-car-vent-kit) (BOM, $40) is a nylon sleeve with an elastic edge. On the Sienna's sliding door it doesn't fit well and can't hold the hoses: they sag, shift, and pull the fabric out of place. This appendix replaces it with a **rigid window insert**: a plastic panel that sits in the window channels, pinched by the raised glass, with both hoses locked into it. The fabric kit is cut up and reused as the weather skirt.
+**Why this exists:** the official [EcoFlow WAVE Car Vent Kit](https://us.ecoflow.com/products/wave-car-vent-kit) (BOM, $40) is a nylon sleeve with an elastic edge. On the Sienna's sliding door it doesn't fit well and can't hold the hoses: they sag, shift, and pull the fabric out of place. This appendix replaces it with a **rigid window insert**: a plastic panel that sits in the window channels, pinched by the raised glass, with both hoses locked into it. The fabric kit is cut up and reused: its hole-and-flap pieces keep the weather out of each hose hole, and the rest becomes the weather skirt.
 
 **Status:** designed, not built; measured 12 Nov 2026 (below), so the panel is ready to template and cut. Every dimension below comes from the measuring sheet at the end of this appendix. **Fill that in first**, then cut a cardboard template before any plastic. This is the no-tent configuration (Section 1): tailgate shut, WAVE 3 venting out a side window instead of the open tailgate.
 
@@ -2844,9 +2846,9 @@ Driver-side slider (the door nearest Panel A's WAVE 3 bay). Taken with the measu
 
 #### Reusing the EcoFlow fabric kit
 
-- **Duct pass-through sleeves:** cut them out and use them as rain boots around each collar on the outside face, held by the same worm-drive clamp.
+- **Hole-and-flap patches (weather protection):** the kit has a flap hanging above each of its two duct holes. Its holes sit close together and the panel's are 16" apart, so cut each hole out as a separate patch with its flap still attached, leaving about 1" of fabric around the hole. Before cutting, measure each flap (width and length) and check it covers the matching panel hole: the intake hole is 6⅛", and the kit's holes may be sized for the duct rather than the collar. On the outside face, slip each patch over its collar so the flap hangs above the hole; the outside worm-drive clamp pins the patch flat against the panel, and a Velcro dot at each lower corner keeps it from lifting. Running, the flap hangs over the collar mouth as a rain hood. Hose out, it folds down over the open hole and fastens to a Velcro strip on the panel below the hole. There's only about 1⅜" of exposed panel below the intake hole, so keep that strip short and low, clear of the U-channel trim.
 - **Main nylon sheet:** cut a ~3" skirt and fix it along the panel's top and side edges with Velcro or foam tape. It covers the corner gaps where the flat panel meets the curved window frame.
-- **Velcro strips:** the skirt fasteners and the hose-support loop.
+- **Velcro strips:** the skirt fasteners, the flap catches below each hole, and the hose-support loop.
 
 #### Materials (~$70–90)
 
@@ -2866,14 +2868,14 @@ Driver-side slider (the door nearest Panel A's WAVE 3 bay). Taken with the measu
 1. **Template first.** Lower the window to your chosen drop. Fit cardboard into the channels and raise the glass until it pinches the cardboard, trimming until it fits. Mark the hole positions on it.
 2. **Cut the plastic.** Trace the template onto ABS. Score and snap the straight edges; cut the curves and holes with a fine-blade jigsaw or hole saw. Sand all edges smooth.
 3. **Edges.** U-channel trim on the bottom edge, foam on the top and side edges.
-4. **Fittings.** Collars and clamps, drain grommet, fabric skirt and boots, hose-support loop.
+4. **Fittings.** Collars and clamps, drain grommet, fabric skirt, hole-and-flap patches with their Velcro catches, hose-support loop.
 5. **Install.** Lower the window, tuck the panel into the top channel, flex it into the side channels, then raise the glass in **short taps**. Auto-up has pinch protection and reverses if you hold the switch. Connect the hoses.
 6. **Remove.** Disconnect the hoses, lower the glass, lift the panel out, store it flat.
 
 #### Rain, heat, bugs, security
 
 - **Condensate drain:** the tube **cannot run uphill** to a window above the unit. Gravity drainage only works downhill. With the WAVE 3 on the floor, drain into a bottle on the floor instead, and check the WAVE 3 manual for which modes produce runoff. The grommet is only useful if the unit sits at window height.
-- **Rain:** the fabric boots over the collars and the top skirt shed most of it; the glass seals the bottom edge.
+- **Rain:** the flaps hood the collars and the top skirt sheds most of it; the glass seals the bottom edge. With the hoses out, fold the flaps down over the holes.
 - **Separation:** 12"+ between holes is usually enough. If you see recirculation, add a short downward fabric sleeve on the exhaust.
 - **Heat:** ABS handles a hot van, but the exhaust collar gets warm in heat mode. Keep fabric clear of the collar mouth.
 - **Bugs:** the panel and skirt close everything except the hose bores, and the unit's own intake filter covers those.
