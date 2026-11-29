@@ -11,7 +11,7 @@ Two-person setup, 2nd row seats **removed entirely** (3rd row folded flat; seat 
 > - **Built this? Feedback wanted.** These changes correct mistakes found while building. If you build from this plan, feedback on the corrections (whether they worked in your van, and what you'd do differently) would be very much appreciated. Report it at https://github.com/jjjjj-enterprises/sienna_camper/issues (no git needed), or through the contact form at https://smoresoutdoors.life/contact.html.
 >
 > - **Length: Panel B is 24", not 29", so the platform is 88.75" overall, not 93.75".** The 93¾" hatch-to-seatback length (V1) was measured with the front seats all the way forward. Nobody drives like that, and it leaves no room to reach the seatback map pockets. **Set the front seats where you want them first (your driving position, with some gap behind them so you can get to the map pockets), then measure hatch to seatbacks and size Panel B to what's left.** <mark>**Install with the front seats' slides in their rearmost position**, so the platform fits even with the seats all the way back; slide them forward to where you drive afterward.</mark> Panel B's frame at 24": long side rails 21" (24" less two 1½" end rails), center bearer cut to the measured gap less ¼" (about 20¾"), short bottom side rails about 18" between the legs. Bed-platform halves for Panel B: 24" side rails, 4 slats each instead of 5, gaps 3⅓". **As built:** the halves were already assembled, so 5⅛" came off one end of each (23⅞", 4 slats, 1½" of open rail at that end, left open on purpose for adjusting later).
-> - **Height: Panels A and B have to come up.** Panel A comes up 4.75" at both ends. Panel B comes up 4.25" at the windshield end and 0.5" at the tailgate end. **For a new build, make the legs longer by those amounts:** Panel A's legs 16.75" → 21.5"; Panel B's windshield-end legs 16.75" → 21", tailgate-end legs 16.75" → 17.25". <mark>**As built** (legs already cut and footed), **changed 7 Nov 2026: the lift goes under the legs, on the floor.** The floor padding squishes under a foot's small pad, so blocks between the panel frame and the bed frame (the first as-built fix) are dropped. One runner per side, two 2x6s and a 1x6 laid flat (3¾"), 34" long, runs front to back under Panel A's four legs and Panel B's two windshield-end legs; a 6" piece of 1x6 goes under each of Panel B's tailgate-end legs and Panel C's driver-side windshield-end leg; Panel C's tailgate-end legs stand on the old comb's metal straps, laid front to back under the anchor board. The bed platform sits straight on the frames. Check Panel A with a level: 3¾" plus the feet's ½" is ½" short of its 4¾", and a second 1x6 on the runners fixes it (Floor Runners sheet).</mark>
+> - **Height: Panels A and B have to come up.** Panel A comes up 4.75" at both ends. Panel B comes up 4.25" at the windshield end and 0.5" at the tailgate end. **For a new build, make the legs longer by those amounts:** Panel A's legs 16.75" → 21.5"; Panel B's windshield-end legs 16.75" → 21", tailgate-end legs 16.75" → 17.25". <mark>**As built** (legs already cut and footed), **changed 7 Nov 2026: the lift goes under the legs, on the floor.** The floor padding squishes under a foot's small pad, so blocks between the panel frame and the bed frame (the first as-built fix) are dropped. One runner per side, two 2x6s and a 1x6 laid flat (3¾"), 34" long, runs front to back under Panel A's four legs and Panel B's two windshield-end legs; <b>changed 25 Nov:</b> at the B/C seam, one stepped pad per side, 8⅜ × 5¼", takes Panel B's tailgate-end leg and Panel C's windshield-end leg (the thicker, 1¼" side under Panel B), replacing the 6" pieces of 1x6; at the tailgate, a black-painted 25 × 5⅝" board with one corner cut off lies under Panel C's driver-side tailgate-end leg and both fridge risers, holding the slides high enough to clear the van's lip, and on the passenger side a board stacked on the old comb's metal strap sits under the anchor board's passenger strip and Panel C's passenger tailgate-end leg. The bed platform sits straight on the frames. **Longer legs are still the better fix for a new build; the runners and pads are what this van has, and they work** (photos: Component 10, "Finished"). Check Panel A with a level: 3¾" plus the feet's ½" is ½" short of its 4¾", and a second 1x6 on the runners fixes it (Floor Runners sheet).</mark>
 > - **The spare tire rides on the hitch bike rack now (owner, 11 Nov), in the second bike's tray, strapped down. When a second bike joins, it moves to a roof carrier.** It rode flat in Panel B (28½" across), and a 24" Panel B has only about 21" between its end rails. Anything in this plan that stows the spare (or the RJ-MODINI kit) in Panel B is superseded.
 > - **No relief notches.** The 3"-wide notches for the old comb's backup straps (Panel B's end bottom rail, Panel C's front bottom rail, blocks and wall) are dropped from the plan. If yours are already cut, leave them; nothing needs them.
 > - The 3D model, the renders and most shop sheets still show the 29" Panel B, the original leg lengths and the spare. Where they differ, this note is right.
@@ -20,11 +20,13 @@ Two-person setup, 2nd row seats **removed entirely** (3rd row folded flat; seat 
 >
 > - **Seams:** the seams are tied with <b>stainless #48 hose clamps</b> (2½–3½") instead of the draw latches: one around each pair of back-to-back bottom rails, two per seam at A/B and B/C, between the legs, over a strip of speaker carpet, with the screw housing turned outward or under (never on top, where the floor sits). The rails line up in height at both seams.
 > - **Panel B floor:** a drop-in floor of ½" plywood, <b>23¾" × 36"</b>, rests on Panel B's two bottom end rails (no spacer), between the legs side to side and stopping just short of the frame ends. It keeps stowed things off the 2nd-row seat slider, which stands 2½" above the van floor. Measure the 36" between your own legs and take ⅛" off. A 1" finger hole near one edge lifts it out. To get it in, slide one end down under a top end rail, then drop the other end in.
-> - **Switches moved (10 Nov):** the FRIDGE/FANS switch plate hangs by Velcro on Panel C's driver rear leg (or a 2x2 near it), on a plug-in harness of leftover 16AWG red/black cord run inside the fridge bay (Fridge Bay Cooling and Switch Plate sheets).
+> - **Switches moved (10 Nov):** the FRIDGE/FANS switch plate hangs by Velcro on Panel C's driver rear leg (or a 2x2 near it), on a plug-in harness of leftover 16AWG red/black cord run inside the fridge bay (Fridge Bay Cooling and Switch Plate sheets). <b>Boxed, 14 Nov:</b> at the cluster the switches were hard to reach, so the plate now sits in a gray hinged plastic box (FRIDGE and FAN labeled inside the lid), on an extension that reaches back to the driver-side tailgate corner. The box isn't fixed to anything; set it wherever it's handy. Tape each wire end with its ID while wiring the extension.
 > - **Control cluster:** the fuse block and W1209 are held on with Velcro, so a pulled wire releases the Velcro instead of the wiring (Fridge Bay Cooling sheet).
 > - **Leg feet:** center the insert bore, and keep frame screws off the bore's line (see the LEG BOTTOM spec below).
 > - **Fridge leg (9 Nov):** a Benro A38FD monopod (flip locks, fold-out base, 39.7 lb, about 21" folded) screws up into a ⅜"-16 T-nut flush in the tray, 2" in from its outer end, when the fridge is pulled out (25½" from the extended tray to the ground, and plenty of adjustment for uneven ground). Fridge Tray sheet, Section I.
 > - **DELTA 3 charging, as built (11 Nov):** a power strip rides in the battery drawer, strapped down with the two units. The DELTA 3's charging cord plugs into the strip, and the strip's own cord leaves through a <b>hole added in the drawer's back wall</b> to reach the van's front AC outlet. The fridge's DC line runs from the DELTA 3's DC output along the cable channel on Panel B to the fridge controller (fuse block and switches) on Panel C, then to the fridge. Photos in order, outlet to fridge: Component 6, "The power path, as built". The seam clamps are photographed under Component 5.
+
+> **Finished, 25 Nov 2026.** The build is complete and is now torn down and in storage. The last as-built changes are folded into the notes above: the stepped pads at the B/C seam and the boards under Panel C's tailgate end (1 Nov note), and the switch box (Switches moved). The fridge's monopod leg and the risers' chain hold-downs are as specified. Photos of all of it: Component 10, "Finished: the last fixes and storage".
 
 **Vehicle measurements** — the van was surveyed on Aug 1 2026 and every dimension in this plan comes from that survey. The full record (V1–V10 interior/opening measurements, F1–F8 rear-floor survey, and the few items still open) is **Appendix A**.
 
@@ -1754,6 +1756,120 @@ Build this one before Component 1 (Rear Pantry) — the pantry tote and the micr
 <figure class="photo-figure">
 <img src="photos/done-04-all-stowed.jpg" alt="The open tailgate with everything stowed: the fridge strapped on the left, the kitchen closed on the right, the mattress on the platform above">
 <figcaption><b>Everything stowed:</b> kitchen, drawer and fridge in, ready to close the hatch.</figcaption>
+</figure>
+
+#### Finished: the last fixes and storage (11–25 Nov 2026)
+
+**Under Panel C's tailgate end.**
+
+<figure class="photo-figure">
+<img src="photos/fin-01-tailgate-boards.jpg" alt="Two boards on a driveway: a long black-painted board with one corner cut off, and a thin wooden strip">
+<figcaption><b>The boards under the tailgate end.</b> The big black one, 25 × 5⅝" with a corner cut off, goes on the driver side under Panel C's tailgate-end leg and both fridge risers. It supports that corner and keeps the risers and slides high enough not to catch on the van's lip. On the passenger side, a board stacked on the old comb's metal strap sits under the anchor board's passenger strip.</figcaption>
+</figure>
+
+<figure class="photo-figure">
+<img src="photos/fin-02-boards-under-risers.jpg" alt="The fridge tray on its slides and riser angles laid out on the black board, with the stacked strip beside it">
+<figcaption><b>Laid out:</b> the fridge tray, slides and risers on the black board, and the stacked board and strap for the passenger side.</figcaption>
+</figure>
+
+<figure class="photo-figure">
+<img src="photos/fin-03-board-under-fridge.jpg" alt="Looking down at the hatch: the fridge tray on its slides, the black board under it along the van's rear lip">
+<figcaption><b>In the van:</b> the black board under the fridge's slides, along the rear lip.</figcaption>
+</figure>
+
+<figure class="photo-figure">
+<img src="photos/fin-04-leg-on-board.jpg" alt="Panel C's carpet-wrapped tailgate-end leg resting on the black board, its cut corner beside the van's trim">
+<figcaption><b>The leg on the board</b>, with the cut corner clearing the van's trim.</figcaption>
+</figure>
+
+**Power.**
+
+<figure class="photo-figure">
+<img src="photos/fin-05-dc-into-power-bay.jpg" alt="Red and black wire from the fridge's DC socket coming through a grommet into the power drawer">
+<figcaption><b>The fridge's DC line</b> coming into the power bay to plug into the EcoFlow.</figcaption>
+</figure>
+
+<figure class="photo-figure">
+<img src="photos/fin-06-wire-channel.jpg" alt="A white slotted cable channel along the bottom rail carrying the DC line from the back of the van to the front drawer">
+<figcaption><b>The wire channel</b> that carries the DC line from the back to the power drawer at the front.</figcaption>
+</figure>
+
+<figure class="photo-figure">
+<img src="photos/fin-07-ac-cord-hole.jpg" alt="The power strip in the battery drawer and a grommeted hole in the drawer's back wall for its cord">
+<figcaption><b>The hole added in the drawer's back wall</b> so the power bay can plug into the Sienna's front AC outlet.</figcaption>
+</figure>
+
+**The fridge leg and the hold-downs.**
+
+<figure class="photo-figure">
+<img src="photos/fin-08-fridge-tray-in-van.jpg" alt="The empty fridge tray pulled out on its slides in the van">
+<figcaption><b>The fridge tray</b>, where the monopod's nut goes.</figcaption>
+</figure>
+
+<figure class="photo-figure">
+<img src="photos/fin-09-tnut-for-monopod.jpg" alt="The fridge tray's plywood bottom with a T-nut fitted and its package beside it">
+<figcaption><b>The T-nut in the tray</b> that the camera monopod screws into, for when the fridge stays out a long time.</figcaption>
+</figure>
+
+<figure class="photo-figure">
+<img src="photos/fin-10-monopod-under-tray.jpg" alt="The fridge pulled out of the open tailgate with a black monopod on a tripod foot holding up the end of its tray">
+<figcaption><b>The monopod in place</b>, holding up the extended fridge tray.</figcaption>
+</figure>
+
+<figure class="photo-figure">
+<img src="photos/fin-11-riser-chain.jpg" alt="An eye bolt in the end of a riser, a quick link and a short chain running down to a shackle on the seat-latch hoop">
+<figcaption><b>The hold-down</b> that keeps the anchor board and risers in place, especially in a crash: eye bolt, quick link, chain, shackle on the seat-latch hoop.</figcaption>
+</figure>
+
+**The switches, moved to a box at the back.**
+
+<figure class="photo-figure">
+<img src="photos/fin-12-switches-old-spot.jpg" alt="From the side door: the controls on Panel C's front wall, under the bed platform, hard to reach">
+<figcaption><b>Where the fridge and fan switches were</b>: on Panel C's front wall under the bed, hard to get to. They moved to the back on an extension.</figcaption>
+</figure>
+
+<figure class="photo-figure">
+<img src="photos/fin-13-switch-extension.jpg" alt="A coiled black multi-wire cable with blue crimp connectors on each end">
+<figcaption><b>The extension</b> made to move the switches.</figcaption>
+</figure>
+
+<figure class="photo-figure">
+<img src="photos/fin-14-extension-wired-in.jpg" alt="The control cluster with the extension's wires connected, each end marked with tape labels">
+<figcaption><b>Wired in at the cluster.</b> Tape with an ID on each wire makes sure the right ones get joined.</figcaption>
+</figure>
+
+<figure class="photo-figure">
+<img src="photos/fin-15-extension-to-box.jpg" alt="The extension in split loom going into the side of a gray plastic box">
+<figcaption><b>The extension into the switch box.</b></figcaption>
+</figure>
+
+<figure class="photo-figure">
+<img src="photos/fin-16-switch-box-wiring.jpg" alt="Inside the gray box: the plywood switch plate with two switches and their wires">
+<figcaption><b>The switch wiring</b> inside the box.</figcaption>
+</figure>
+
+<figure class="photo-figure">
+<img src="photos/fin-17-switch-box.jpg" alt="The open gray box with FRIDGE and FAN written inside the lid and both switches lit blue">
+<figcaption><b>The finished switch box</b>, FRIDGE and FAN, loose so it can go wherever it's handy.</figcaption>
+</figure>
+
+**Under the legs.**
+
+<figure class="photo-figure">
+<img src="photos/fin-18-seam-pads.jpg" alt="Two black-painted stepped pads, one with a plywood square on half of it">
+<figcaption><b>The pads at the B/C seam</b>, 8⅜ × 5¼", for Panel C's windshield-end feet and Panel B's tailgate-end feet, where the van's floor was mushy. The thicker, 1¼" side goes under Panel B.</figcaption>
+</figure>
+
+<figure class="photo-figure">
+<img src="photos/fin-19-floor-runners.jpg" alt="Two black-painted floor runners, each with plywood squares with holes at the ends for the feet">
+<figcaption><b>The floor runners, as built:</b> two 2x6s and a 1x6 each, under Panel A and Panel B's windshield-end legs, with plywood squares with holes so the feet can't slide. This fixes leg lengths that came out wrong; for a new build, longer legs are still the better answer, but this works.</figcaption>
+</figure>
+
+**Stored.**
+
+<figure class="photo-figure">
+<img src="photos/fin-20-in-storage.jpg" alt="A backyard storage shed holding the bed platform, the fridge, the kitchen and the panels">
+<figcaption><b>The build torn down and in storage.</b></figcaption>
 </figure>
 
 ---
